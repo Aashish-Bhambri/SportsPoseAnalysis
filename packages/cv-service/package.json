@@ -1,0 +1,8 @@
+{
+  "name": "cv-service",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "C:/Users/aashish/Downloads/Project/SportsPrototype/.venv311/Scripts/python.exe main.py"
+  }
+}

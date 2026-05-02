@@ -1,6 +1,7 @@
 main_old.py
 
 .venv312
+.venv311
 .venv
 
 run_linux.sh
@@ -8,3 +9,5 @@ run_linux.sh
 desktop.ini
 
 __pycache__
+node_modules
+.env
